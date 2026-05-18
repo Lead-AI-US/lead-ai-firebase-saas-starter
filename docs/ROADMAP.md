@@ -2,23 +2,32 @@
 
 ## Status
 
-Planned
+Starter Kit / In Development
 
-## Phase 1: Foundation
+## Phase 1: Product Foundation
 
-- Select frontend framework.
-- Define Firebase project setup.
-- Design user, organization, and role data model.
+- Confirm target user and first use case.
+- Define data model, environment variables, and security boundaries.
+- Create the first UI or API skeleton.
+- Add test strategy and deployment assumptions.
 
-## Phase 2: MVP
+## Phase 2: MVP Demo
 
-- Add authentication.
-- Add protected dashboard routes.
-- Add Firestore rules and server-side authorization checks.
-- Add environment and deployment documentation.
+- Implement the core workflow: Create the starter folder structure, auth layout, and Firestore rules placeholder.
+- Add realistic sample data and public-safe examples.
+- Add screenshots or a short demo video.
+- Validate the workflow with at least one business scenario.
 
-## Phase 3: Product Expansion
+## Phase 3: Trust And Integrations
 
-- Add billing-ready data structures.
-- Add AI provider integration pattern.
-- Add starter templates for common Lead.AI products.
+- Add authentication or protected access where needed.
+- Add integration placeholders or provider adapters.
+- Add monitoring, logging, error handling, and abuse controls.
+- Improve responsible AI notes, human review paths, and explainability.
+
+## Phase 4: Product Readiness
+
+- Add automated tests and setup verification.
+- Finalize deployment documentation.
+- Review security and privacy posture.
+- Decide whether status should move to Demo Ready, In Development, or Production Ready.

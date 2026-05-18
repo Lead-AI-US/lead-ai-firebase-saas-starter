@@ -2,19 +2,37 @@
 
 ## Status
 
-Planned
+Starter Kit / In Development
 
-Security controls must be reviewed again when Firebase application code is added.
+Security controls must be reviewed again when implementation code, integrations, or deployment configuration are added.
 
-## Requirements
+## Baseline Rules
 
-- Do not commit Firebase admin credentials, private keys, `.env` files, or customer data.
-- Keep admin SDK credentials server-side only.
-- Enforce Firestore security rules.
-- Verify protected route access on the server.
+- Never commit secrets, API keys, tokens, private credentials, `.env` files, customer exports, or private datasets.
+- Use `.env.example` for placeholder configuration names only.
+- Validate all user input before storage, scoring, AI processing, or external API calls.
+- Do not log personally identifiable information or private customer data.
+- Add authentication and authorization before handling protected business data.
+- Review dependencies and provider integrations before public demos.
+
+## Product-Specific Risks
+
+- Keep Firebase admin credentials server-side only.
+- Review Firestore rules before deployment.
 - Scope organization data by authenticated user and role.
-- Review AI provider calls for private data exposure.
 
-## Reporting
+## Responsible AI Controls
 
-Report security concerns privately to the maintainer before public disclosure.
+- Make limitations clear to users.
+- Avoid unsupported accuracy or reliability claims.
+- Provide human handoff or review for sensitive, uncertain, or high-impact workflows.
+- Prefer explainable factors for scores, summaries, and recommendations.
+
+## Security Review Checklist
+
+- [ ] Secret scan completed.
+- [ ] `.env.example` is accurate.
+- [ ] Input validation documented.
+- [ ] Auth and authorization expectations documented.
+- [ ] Logging reviewed for private data exposure.
+- [ ] Responsible AI limitations documented.

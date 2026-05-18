@@ -5,10 +5,13 @@ node_modules/
 .next/
 dist/
 build/
+coverage/
 __pycache__/
+.pytest_cache/
+.mypy_cache/
 .venv/
 venv/
-.firebase/
-firebase-debug.log
 .DS_Store
 *.log
+.firebase/
+firebase-debug.log
